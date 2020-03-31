@@ -1,0 +1,1 @@
+Descrizione dell'architettura del progetto.
