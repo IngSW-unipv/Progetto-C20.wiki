@@ -1,0 +1,1 @@
+Elenco dei termini propri del progetto.
