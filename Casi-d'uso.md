@@ -4,7 +4,7 @@
 
 **Livello:** Obiettivo utente.
 
-**Attore primario:** Giocatore che hosta la partita.
+**Attore primario:** Giocatore Admin.
 
 **Stakeholders e interessi:**
 
