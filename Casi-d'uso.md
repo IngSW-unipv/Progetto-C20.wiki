@@ -24,7 +24,7 @@
 
 5. Tutti i Giocatori visualizzano la tabella dei punteggi e il relativo vincitore.
 
-(Consultare le _regole di dominio_ e i termini: "round" , “hostare una partita”, “unirsi a una partita” e “tabella dei punteggi” nel _glossario_ per i dettagli)
+(Consultare le _regole del gioco_ e i termini: "round" , “hostare una partita”, “unirsi a una partita” e “tabella dei punteggi” nel _glossario_ per i dettagli)
 
 
 ## Estensioni:
