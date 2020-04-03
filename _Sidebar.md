@@ -1,1 +1,0 @@
-Regole del gioco
