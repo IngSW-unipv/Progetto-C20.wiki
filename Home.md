@@ -2,8 +2,9 @@
 
 - [[Visione]]
 - [[Requisiti]]
-- [[Glossario]]
 - [[Casi d'uso]]
+- [[Glossario]]
+- [[Regole del gioco]]
 - [[Modello di dominio]]
 - [[Architettura]] 
 - [[Progetto]] 
