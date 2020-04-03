@@ -1,1 +1,1 @@
-![](https://www.chacos.com/on/demandware.static/-/Sites-chacos_us-Library/default/dw6141e64c/content/seasonal-content/landing-pages/pacman/2017/08/chco-20170814-desktop-pacman-header-bkgd.jpg)
+![Footer pacman 2](https://user-images.githubusercontent.com/62259407/78376923-45ec1000-75cf-11ea-9aea-44fa89570685.jpg)
