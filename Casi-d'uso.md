@@ -8,13 +8,13 @@
 
 **Stakeholders e interessi:**
 
-* **Giocatore Admin:** vuole hostare la partita sul suo computer e giocare con i giocatori Ospiti.
+* **Giocatore Admin:** vuole ospitare la partita sul suo computer e giocare con i giocatori Ospiti.
 
 * **Giocatore Ospiti:** vuole entrare nella partita del giocatore Admin e giocare con tutti i giocatori.
 
 ## Scenario principale di successo:
 
-1. Il Giocatore Admin avvia l’Applicazione e hosta la partita sul proprio computer, impostando il numero di Giocatori massimi e aspettando che i Giocatori Ospiti si uniscano.
+1. Il Giocatore Admin avvia l’Applicazione e ospita la partita sul proprio computer, impostando il numero di Giocatori massimi e aspettando che i Giocatori Ospiti si uniscano.
 
 2. I Giocatori Ospiti si uniscono alla partita del Giocatore Admin.
 
@@ -24,7 +24,7 @@
 
 5. Tutti i Giocatori visualizzano la tabella dei punteggi e il relativo vincitore.
 
-(Consultare le _regole del gioco_ e i termini: "round" , “hostare una partita”, “unirsi a una partita” e “tabella dei punteggi” nel _glossario_ per i dettagli)
+(Consultare le _regole del gioco_ e i termini: "round" , “ospitare una partita”, “unirsi a una partita” e “tabella dei punteggi” nel _glossario_ per i dettagli)
 
 
 ## Estensioni:
