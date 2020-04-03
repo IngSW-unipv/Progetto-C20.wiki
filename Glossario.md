@@ -1,5 +1,3 @@
-//Bozza
-
 # Glossario:
 
 * **Fantasma:** E’ il nemico di Pac-Man, in una partita ce ne possono essere 1, 2, 3 o 4, a seconda dei Giocatori presenti. Un fantasma non può mangiare le pillole. Il suo compito è quello di inseguire Pac-Man e di mangiarlo. I fantasmi non possono mangiarsi e non collidono tra di loro.
