@@ -24,7 +24,7 @@
 
 5. Tutti i Giocatori visualizzano la tabella dei punteggi e il relativo vincitore.
 
-(Consultare le _regole del gioco_ e i termini: "round" , “ospitare una partita”, “unirsi a una partita” e “tabella dei punteggi” nel _glossario_ per i dettagli)
+(Consultare le [regole del gioco](https://github.com/IngSW-unipv/Progetto-C20/wiki/Regole-del-gioco#regole-del-gioco) e i termini: "round" , “ospitare una partita”, “unirsi a una partita” e “tabella dei punteggi” nel [glossario](https://github.com/IngSW-unipv/Progetto-C20/wiki/Glossario#glossario) per i dettagli)
 
 
 ## Estensioni:
@@ -38,4 +38,5 @@ Se il sistema dovesse fallire:
 ## Requisiti speciali:
 
 Tutti i Giocatori hanno bisogno di una tastiera.
+
 
