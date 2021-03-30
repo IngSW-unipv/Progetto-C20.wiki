@@ -4,19 +4,17 @@
 
 **Livello:** Obiettivo utente.
 
-**Attore primario:** Giocatore Admin.
+**Attore primario:** Giocatore.
 
-**Stakeholders e interessi:**
+* **Giocatore principale:** vuole giocare nel ruolo di Pac-Man.
 
-* **Giocatore Admin:** vuole ospitare la partita sul suo computer e giocare con i giocatori Ospiti.
-
-* **Giocatore Ospiti:** vuole entrare nella partita del giocatore Admin e giocare con tutti i giocatori.
+* **Giocatori secondari:** vogliono giocare assieme contro il Giocatore Principale.
 
 ## Scenario principale di successo:
 
-1. Il Giocatore Admin avvia l’Applicazione e ospita la partita sul proprio computer, impostando il numero di Giocatori massimi e aspettando che i Giocatori Ospiti si uniscano.
+1. Il Giocatore principale avvia l’Applicazione e ospita la partita sul proprio computer, impostando il numero di Giocatori massimi e aspettando che i Giocatori secondari lo raggiungano.
 
-2. I Giocatori Ospiti si uniscono alla partita del Giocatore Admin.
+2. I Giocatori secondari si riuniscono sulla tastiera del Giocatore principale.
 
 3. La partita inizia e tutti i Giocatori giocano.
 
@@ -31,12 +29,12 @@
 
 Se il sistema dovesse fallire:
 
-1. Il Giocatore Admin riavvia l’Applicazione.
+1. Il Giocatore principale riavvia l’Applicazione.
 
 2. Seguire lo Scenario principale di successo.
 
 ## Requisiti speciali:
 
-Tutti i Giocatori hanno bisogno di una tastiera.
+1 Tastiera con tastierini numerici inclusi.
 
 
