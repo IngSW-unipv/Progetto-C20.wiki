@@ -1,0 +1,3 @@
+Lo scopo di questo progetto è quello di creare una versione semplificata del classico gioco arcade: Pac-Man.
+
+Una delle più grandi difficoltà di questo progetto risiede nell'implementazione di un interfaccia grafica che permetta di giocare in tempo reale, senza turni come intermezzo, la realtà dei fatti è che l'immagine viene aggiornata di volta in volta, ma in tempi talmente brevi da non essere visibili all'occhio umano.
