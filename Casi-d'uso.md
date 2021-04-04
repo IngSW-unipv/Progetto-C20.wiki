@@ -37,4 +37,44 @@ Se il sistema dovesse fallire:
 
 1 Tastiera con tastierini numerici inclusi.
 
+-----
+
+# UC1 use case: Play Pac-Man
+
+** Range: ** Pac-man application.
+
+** Level: ** User goal.
+
+** Primary Actor: ** Player.
+
+* ** Main Player: ** wants to play the role of Pac-Man.
+
+* ** Side Players: ** They want to play together against the Main Player.
+
+## Main Success Scenario:
+
+1. The main player starts the application and hosts the game on their computer, setting the maximum number of players and waiting for the secondary players to join in.
+
+2. Secondary Players gather on the Primary Player's keyboard.
+
+3. The game begins and all Players play.
+
+4. The game ends when the last round ends.
+
+5. All Players see the score table and the relative winner.
+
+(See the [game rules] (https://github.com/IngSW-unipv/Progetto-C20/wiki/Regole-del-gioco#regole-del-gioco) and the terms: "round", “host a game "," Join a game "and" score table "in the [glossary] (https://github.com/IngSW-unipv/Progetto-C20/wiki/Glossario#glossario) for details)
+
+
+## Extensions:
+
+If the system fails:
+
+1. The main player restarts the application.
+
+2. Follow the Main Success Scenario.
+
+## Special Requirements:
+
+1 Keyboard with numeric keypads included.
 
