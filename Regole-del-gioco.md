@@ -31,4 +31,37 @@ Quando ogni giocatore ha giocato nel ruolo di pacman il gioco terminer√† e verr√
 * **Pillola grande:** 50 punti.
 * **Fantasma mangiato:** 200 punti.
 
+------
 
+# Rules of the game:
+
+** Number of Players: ** from 1 to 4.
+
+The ** Players ** take turns playing the role of ** Pac-Man ** and the rest play the ** ghosts **.
+
+## Pac-Man:
+The Player who plays the role of ** Pac-Man ** must take as many ** dots ** in order to accumulate as many points as possible.
+In the maze there are also some ** bigger dots ** which, when eaten, change the color of the ghosts making them vulnerable for a few seconds.
+
+## Ghosts:
+Players who play the role of ** ghosts ** must chase Pac-Man and hit him.
+If one of the ghosts manages to hit Pac-Man the round will end.
+Ghosts cannot eat any type of dots.
+
+## End of the game:
+When each player has played the role of pacman the game will end and the ** Scoreboard ** will be executed, showing the ranking and the winning Player.
+
+## Commands:
+** Player 1: ** w, a, s, d.
+** Player 2: ** t, f, g, h.
+** Player 3: ** i, j, k, l.
+** Player 4: ** directional darts.
+** Player 5: ** 8 4 5 6 (of the numeric keypad).
+
+## Scores:
+
+### As Pac-Man:
+
+* ** Small dot: ** 10 points.
+* ** Large dot: ** 50 points.
+* ** Ghost eaten: ** 200 points.
