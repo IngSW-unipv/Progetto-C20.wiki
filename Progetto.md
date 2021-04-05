@@ -4,4 +4,4 @@
 ![DiagrammaClassiIniziale](https://user-images.githubusercontent.com/62259407/113584144-d61dc480-962a-11eb-9f3e-487b1b2a171c.png)
 
 ## Diagramma delle classi finale:
-![Diagramma_Classi](https://user-images.githubusercontent.com/62259407/113474709-dde63900-9471-11eb-8435-196be22b5d90.png)
+![ClassDiagram](https://user-images.githubusercontent.com/61838556/113586929-6f020f00-962e-11eb-9ad5-979c618fe372.png)
