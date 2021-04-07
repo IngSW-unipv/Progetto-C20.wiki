@@ -39,6 +39,32 @@ Se il sistema dovesse fallire:
 
 -----
 
+# Caso d’uso UC2 (formato informale)
+
+**Pacman incontra un oggetto:** (nome)
+
+**Scenario di successo principale:**
+Pacman intercetta un oggetto. Il sistema aggiorna il punteggio e l'oggetto sparisce dal mappa.
+
+**Scenari alternativi:**
+1. Se l'oggetto era l'ultimo della mappa, pacman passa al livello successivo.
+2. Se l'ogetto era una frutta, pacman può mangiare i fantasmini.
+3. Se l'oggetto era un muro, pacman resta fermo finchè non riceve una nuova istruzione.
+
+-----
+
+# Caso d’uso UC3 (formato informale)
+
+**Un fantasma intercetta pacman:** (nome)
+**Scenario di successo principale:**
+Un fantasma intercetta pacman. Pacman muore e passa il turno ad un altro giocatore.
+**Scenari alternativi:**
+1. Se era previsto un solo giocatore, il gioco finisce.
+2. Se era il turno dell’ultimo giocatore, il gioco finisce.
+3. Se il fantasma si poteva mangiare, si aggiorna il punteggio di pacman ed il fantasma sparice dal mappa.
+
+-----
+
 # UC1 use case: Play Pac-Man
 
 ** Range: ** Pac-man application.
@@ -78,3 +104,28 @@ If the system fails:
 
 1 Keyboard with numeric keypads included.
 
+-----
+
+# UC2 use case (informal format)
+
+** Pacman encounters an object: ** (name)
+
+** Main Success Scenario: **
+Pacman intercepts an object. The system updates the score and the object disappears from the map.
+
+** Alternative scenarios: **
+1. If the object was the last one on the map, pacman goes to the next level.
+2. If the object was a fruit, pacman can eat ghosts.
+3. If the object was a wall, pacman remains stationary until it receives a new instruction.
+
+-----
+
+# UC3 use case (informal format)
+
+** A ghost intercepts pacman: ** (name)
+** Main Success Scenario: **
+A ghost intercepts pacman. Pacman dies and passes the turn to another player.
+** Alternative scenarios: **
+1. If there was only one player, the game ends.
+2. If it was the last player's turn, the game ends.
+3. If the ghost could be eaten, the pacman score is updated and the ghost disappears from the map.
