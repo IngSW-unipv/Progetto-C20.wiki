@@ -44,6 +44,7 @@ Se il sistema dovesse fallire:
 **Pacman incontra un oggetto:** (nome)
 
 **Scenario di successo principale:**
+
 Pacman intercetta un oggetto. Il sistema aggiorna il punteggio e l'oggetto sparisce dal mappa.
 
 **Scenari alternativi:**
@@ -61,6 +62,7 @@ Pacman intercetta un oggetto. Il sistema aggiorna il punteggio e l'oggetto spari
 **Un fantasma intercetta pacman:** (nome)
 
 **Scenario di successo principale:**
+
 Un fantasma intercetta pacman. Pacman muore e passa il turno ad un altro giocatore.
 
 **Scenari alternativi:**
@@ -116,12 +118,13 @@ If the system fails:
 
 # UC2 use case (informal format)
 
-** Pacman encounters an object: ** (name)
+**Pacman encounters an object:** (name)
 
-** Main Success Scenario: **
+**Main Success Scenario:**
+
 Pacman intercepts an object. The system updates the score and the object disappears from the map.
 
-** Alternative scenarios: **
+**Alternative scenarios:**
 
 1. If the object was the last one on the map, pacman goes to the next level.
 
@@ -133,12 +136,13 @@ Pacman intercepts an object. The system updates the score and the object disappe
 
 # UC3 use case (informal format)
 
-** A ghost intercepts pacman: ** (name)
+**A ghost intercepts pacman:** (name)
 
-** Main Success Scenario: **
+**Main Success Scenario:**
+
 A ghost intercepts pacman. Pacman dies and passes the turn to another player.
 
-** Alternative scenarios: **
+**Alternative scenarios:**
 
 1. If there was only one player, the game ends.
 
