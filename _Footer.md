@@ -1,6 +1,6 @@
 # Caso d’uso UC2 (formato informale)
 
-**Pacman incontra un oggetto : ** (nome)
+**Pacman incontra un oggetto:**
 
 **Scenario di successo principale:**
 Pacman intercetta un oggetto. Il sistema aggiorna il punteggio e l'oggetto sparisce dal mappa.
