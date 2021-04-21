@@ -77,15 +77,15 @@ Un fantasma intercetta pacman. Pacman muore e passa il turno ad un altro giocato
 
 # UC1 use case: Play Pac-Man
 
-** Range: ** Pac-man application.
+**Range:** Pac-man application.
 
-** Level: ** User goal.
+**Level:** User goal.
 
-** Primary Actor: ** Player.
+**Primary Actor:** Player.
 
-* ** Main Player: ** wants to play the role of Pac-Man.
+* **Main Player:** wants to play the role of Pac-Man.
 
-* ** Side Players: ** They want to play together against the Main Player.
+* **Side Players:** They want to play together against the Main Player.
 
 ## Main Success Scenario:
 
