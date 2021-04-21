@@ -62,6 +62,6 @@ When each player has played the role of pacman the game will end and the **Score
 
 ### As Pac-Man:
 
-* ** Small dot: ** 10 points.
-* ** Large dot: ** 50 points.
-* ** Ghost eaten: ** 200 points.
+* **Small dot:** 10 points.
+* **Large dot:** 50 points.
+* **Ghost eaten:** 200 points.
