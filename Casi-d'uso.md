@@ -100,7 +100,7 @@ Un fantasma intercetta pacman. Pacman muore e passa il turno ad un altro giocato
 
 5. All Players see the score table and the relative winner.
 
-(See the [game rules] (https://github.com/IngSW-unipv/Progetto-C20/wiki/Regole-del-gioco#regole-del-gioco) and the terms: "round", “host a game "," Join a game "and" score table "in the [glossary] (https://github.com/IngSW-unipv/Progetto-C20/wiki/Glossario#glossario) for details)
+(See the [game rules] (https://github.com/IngSW-unipv/Progetto-C20/wiki/Regole-del-gioco#regole-del-gioco) and the terms: "round", “host a game" , "Join a game" and "score table" in the [glossary] (https://github.com/IngSW-unipv/Progetto-C20/wiki/Glossario#glossario) for details)
 
 
 ## Extensions:
