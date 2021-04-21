@@ -52,11 +52,11 @@ Ghosts cannot eat any type of dots.
 When each player has played the role of pacman the game will end and the **Scoreboard** will be executed, showing the ranking and the winning Player.
 
 ## Commands:
-** Player 1: ** w, a, s, d.
-** Player 2: ** t, f, g, h.
-** Player 3: ** i, j, k, l.
-** Player 4: ** directional darts.
-** Player 5: ** 8 4 5 6 (of the numeric keypad).
+**Player 1:** w, a, s, d.
+**Player 2:** t, f, g, h.
+**Player 3:** i, j, k, l.
+**Player 4:** directional darts.
+**Player 5:** 8 4 5 6 (of the numeric keypad).
 
 ## Scores:
 
