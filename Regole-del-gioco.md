@@ -35,9 +35,9 @@ Quando ogni giocatore ha giocato nel ruolo di pacman il gioco terminer√† e verr√
 
 # Rules of the game:
 
-** Number of Players: ** from 1 to 4.
+**Number of Players:** from 1 to 4.
 
-The ** Players ** take turns playing the role of ** Pac-Man ** and the rest play the ** ghosts **.
+The **Players** take turns playing the role of **Pac-Man** and the rest play the **ghosts**.
 
 ## Pac-Man:
 The Player who plays the role of ** Pac-Man ** must take as many ** dots ** in order to accumulate as many points as possible.
