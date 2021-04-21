@@ -74,6 +74,7 @@ Un fantasma intercetta pacman. Pacman muore e passa il turno ad un altro giocato
 3. Se il fantasma si poteva mangiare, si aggiorna il punteggio di pacman ed il fantasma sparice dal mappa.
 
 -----
+-----
 
 # UC1 use case: Play Pac-Man
 
