@@ -2,10 +2,10 @@
 
 - [[View]]
 - [[Requirements]]
-- [[Use cases]
+- [[Use cases]]
 - [[Gloassary]]
 - [[Game's rules]]
-- [[Domain model]
+- [[Domain model]]
 - [[Architecture]] 
 - [[Project]] 
 
