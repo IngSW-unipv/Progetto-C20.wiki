@@ -3,7 +3,7 @@
 - [[View]]
 - [[Requirements]]
 - [[Use cases]]
-- [[Gloassary]]
+- [[Glossary]]
 - [[Game's rules]]
 - [[Domain model]]
 - [[Architecture]] 
