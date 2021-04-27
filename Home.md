@@ -1,12 +1,12 @@
 # Documenti del progetto
 
-- [[Visione]]
-- [[Requisiti]]
-- [[Casi d'uso]]
-- [[Glossario]]
-- [[Regole del gioco]]
-- [[Modello di dominio]]
-- [[Architettura]] 
-- [[Progetto]] 
+- [[View]]
+- [[Requirements]]
+- [[Use cases]
+- [[Gloassary]]
+- [[Game's rules]]
+- [[Domain model]
+- [[Architecture]] 
+- [[Project]] 
 
 _wakka wakka_
